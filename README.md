@@ -23,7 +23,7 @@ Given a configuration file, the program builds an in-memory data structure holdi
     - [References](#references)
     - [Imports](#imports)
     - [Comments](#comments)
-  - [Programmatic API](#programmatic-api)
+  - [API](#api)
   - [Architecture](#architecture)
   - [Diagnostics](#diagnostics)
   - [Repository structure](#repository-structure)
@@ -179,7 +179,7 @@ Comments are not part of the semantic data structure, but they are recorded (`An
 
 ---
 
-## Programmatic API
+## API
 
 The core class is `Configuration`, a `LinkedHashMap<String, Section>` (section name → section, in definition order).
 
